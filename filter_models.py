@@ -13,7 +13,7 @@ def list_mlx_models():
         search="4bit", 
         sort="downloads",
         direction=-1, # Descending (High to Low)
-        limit=20
+        limit=200
     )
 
     print(f"{'DOWNLOADS':<12} | {'MODEL ID'}")
